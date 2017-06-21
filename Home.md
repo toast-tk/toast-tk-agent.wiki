@@ -3,150 +3,79 @@
 
 # Documentation
 
-I.	Presentation :
+## I.	Presentation :
 Toast TK est un ensemble de solutions harmonieuses pour réaliser les tests sur tout type de plateforme.
 
+<a href="http://toast-tk.io"><img src="https://github.com/toast-tk/toast-tk-webapp/tree/master/public/images/ToastScheme1.png?raw=true" align="center" height="50"></a>
 
 L’agent de TOAST est le module central entre la WebApp, l’engine et les différents plugins.  
  
-II.	INSTALLATION
+## II.	INSTALLATION
 L’installation de l’agent est simple et se fait en 2 étapes.
 
-A.	Configurations requises :
+### A.	Configurations requises :
 L’installeur de l’agent se fait sur des machines Windows 32 ou 64 bits. Deux installeurs sont disponibles pour ces deux configurations. 
 Il est cependant possible d’installer sur d’autres types de machines (Mac ou Linux) via des manipulations manuelles. 
 
-B.	Installation de l’agent :
+### B.	Installation de l’agent :
 L’installation de l’agent se fait via l’exécution d’un fichier msi. Il suffit de suivre les 6 étapes de l’installation comme suit pour installer l’agent. Il y a un installation disponible
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 L’installeur créer des fichiers automatiquement dans le répertoire choisit à l’étape 3 et sur le répertoire « C:\Users\USERNAME\.toast\ ». 
 
 A noté : il n’est pas possible d’installer l’agent sur les répertoires « Program Files » car cette installation requière les droits d’administrateurs. 
 
 
-
-C.	Installation des plugins :
-L’installation de différents plugins se fait via l’exécution d’un bat : « PackageInstaller.bat ». Les archives .jar des plugins sont alors déplacées au bon endroit (C:\Users\USERNAME\.toast\plugin\). 
-
-
-
-Aujourd’hui, 4 plugins sont développés : 
-•	XML helper (ce plugin permet de travailler sur des données XML)
-•	WebService helper (ce plugin permet de faire des appels de WS)
-•	BDD helper (ce plugin permet de faire des appels de BDD)
-•	File helper (ce plugin permet de travailler avec des fichiers textes)
- 
-III.	Utilisation du module execution des scenarii
-A.	La réalisation des cahiers de tests :
+## III.	Utilisation du module execution des scenarii
+### A.	La réalisation des cahiers de tests :
 Les cahiers de tests sont découpés en scénarios. Un scénario se découpe en plusieurs actions. 
 L’enchainement des différentes actions est modulable et permet de réaliser tout type de tests sur tout type d’environnement. 
  
+<a href="http://toast-tk.io"><img src="https://github.com/toast-tk/toast-tk-webapp/tree/master/public/images/ToastScheme2.png?raw=true" align="center" height="50"></a>
 Figure – Schématisation de l'utilisation de TOAST
+
 Les scénarios se basent sur :
--	des modules génériques qui ont été développé pour différent projet et permet de mutualiser les développements
--	des modules spécifique qui ont été développé pour ce projet et permet de s’interfacer avec l’application spécifique
+* des modules génériques qui ont été développé pour différent projet et permet de mutualiser les développements
+* des modules spécifique qui ont été développé pour ce projet et permet de s’interfacer avec l’application spécifique
 
 La réalisation des cahiers de tests se fait sur des fichiers textes ou via la WebApp au format de phrases simples.
-Voici un exemple simple de scénarios faisant des appels GET et PUT : 
- 
+Voici un exemple simple de scénarios faisant un appel POST : 
+`|| scenario || service ||`
+`| Scenario {{ID}} |`
+`| Definir le timeout : *5000* ms |`
+`| Se connecter au WebService Nom: *$NomSchema* Login: *$wsUser* Pswd: *$wsPassword* |`
+`| Se connecter au serveur URL: *$URLWS* Port: *$PortWS* |`
+`| Definir le header *Content-type* a *application/xml* |`
+`| Appeler le service POST *$URLPUT* avec les donnees *$post* |`
+`| Recuperer le dernier message erreur |`
+`| Recuperer le dernier status code |`
 
 
 La lecture des phrases se fait de façons génériques :
--	la phrase et la donnée de sortie associée sont séparé par des pipes « | »
--	les variables ont comme entête par des « $ ».
--	les données en entrée sont encadrées par des « * »  
+* la phrase et la donnée de sortie associée sont séparé par des pipes « | »
+* les variables ont comme entête par des « $ ».
+* les données en entrée sont encadrées par des « * »  
 La liste des phrases disponible sur l’excel fournis avec l’installeur et sont trié par nom de plugin. 
 
-B.	La configuration :
+### B.	La configuration :
 L’exécution est simple et génère un rapport html. 
 Pour lancer l’application, il suffit d’exécuter le raccourci positionné sur le bureau ou l’exécutable dans le répertoire de l’application. 
 
 Ce répertoire est par défaut :
-C:\Users\USERNAME\ToastTK\Toast-Agent.exe
+`C:\Users\USERNAME\ToastTK\Toast-Agent.exe`
 
 Lorsque l’application se lance, l’agent se trouve en bas à droite de votre écran comme le montre l’impression écran de droite. 
 
 L’application a plusieurs fonctionnalités. La fonctionnalité qui nous intéresse est l’exécution des scripts (Execute Scripts).
 
 Pour ce faire, il est nécessaire de configurer l’application avant d’exécuter les scripts via Settings. Pour exécuter les scripts, seul les 2 paramètres de droite du premier onglet nous intéresse : 
--	Plugin directory est le répertoire où se situe les plugins : par défaut correctement configuré.
--	Script Directory est le répertoire où se situe les scripts : tous les scripts dans ce répertoire seront exécuté à la suite. 
-
-
-
+* Plugin directory est le répertoire où se situe les plugins : par défaut correctement configuré.
+* Script Directory est le répertoire où se situe les scripts : tous les scripts dans ce répertoire seront exécuté à la suite. 
 
 
 Pour le module web-driver, il est possible de modifier le paramétrage par défaut du fichier toast.properties qui se trouve dans le répertoire par défaut (C:\Users\USERNAME\ToastTK\ toast.properties).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-C.	L’exécution:
+### C.	L’exécution:
 
 Une fois le paramétrage réalisé, il suffit de lancer les scripts via le menu principal. L’exécution du script génère un fichier HTML que vous pourrez retrouver sur le répertoire :
-
-« C:\Users\USERNAME\.toast\target\toast-test-results\ »
+`C:\Users\USERNAME\.toast\target\toast-test-results\`
 
