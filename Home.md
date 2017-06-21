@@ -40,14 +40,22 @@ Les scénarios se basent sur :
 La réalisation des cahiers de tests se fait sur des fichiers textes ou via la WebApp au format de phrases simples.
 Voici un exemple simple de scénarios faisant un appel POST : 
 
-`|| scenario || service || \r\n
+`|| scenario || service ||
+
 | Scenario {{ID}} |
+
 | Definir le timeout : *5000* ms |
+
 | Se connecter au WebService Nom: *$NomSchema* Login: *$wsUser* Pswd: *$wsPassword* |
+
 | Se connecter au serveur URL: *$URLWS* Port: *$PortWS* |
+
 | Definir le header *Content-type* a *application/xml* |
+
 | Appeler le service POST *$URLPUT* avec les donnees *$post* |
+
 | Recuperer le dernier message erreur |
+
 | Recuperer le dernier status code |`
 
 
