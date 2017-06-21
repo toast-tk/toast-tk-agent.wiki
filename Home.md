@@ -6,7 +6,6 @@
 I.	Presentation :
 Toast TK est un ensemble de solutions harmonieuses pour réaliser les tests sur tout type de plateforme.
 
-![](C:\Users\ncohen\Downloads\image1.png)
 
 L’agent de TOAST est le module central entre la WebApp, l’engine et les différents plugins.  
  
