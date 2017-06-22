@@ -92,3 +92,6 @@ Pour le module web-driver, il est possible de modifier le paramétrage par défa
 Une fois le paramétrage réalisé, il suffit de lancer les scripts via le menu principal. L’exécution du script génère un fichier HTML que vous pourrez retrouver sur le répertoire :
 `C:\Users\USERNAME\.toast\target\toast-test-results\`
 
+<a><img src="https://user-images.githubusercontent.com/20339110/27422732-8eb1e6b4-572f-11e7-86f7-64de9f2e834c.png" align="center"></a>
+
+
