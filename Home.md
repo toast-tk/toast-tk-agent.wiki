@@ -21,7 +21,7 @@ Il est cependant possible d’installer sur d’autres types de machines (Mac ou
 L’installation de l’agent se fait via l’exécution d’un fichier msi. Il suffit de suivre les 6 étapes de l’installation comme suit pour installer l’agent. Il y a un installation disponible
 
 L’installeur créer des fichiers automatiquement dans le répertoire choisit à l’étape 3 et sur le répertoire :
- `C:\Users\USERNAME\\.toast\`
+ `C:\Users\USERNAME\.toast\`
 
 A noté : il n’est pas possible d’installer l’agent sur les répertoires « Program Files » car cette installation requière les droits d’administrateurs. 
 
