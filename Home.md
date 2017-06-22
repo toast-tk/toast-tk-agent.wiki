@@ -18,7 +18,9 @@ L’installeur de l’agent se fait sur des machines Windows 32 ou 64 bits. Deux
 Il est cependant possible d’installer sur d’autres types de machines (Mac ou Linux) via des manipulations manuelles. 
 
 ### B.	Installation de l’agent :
-L’installation de l’agent se fait via l’exécution d’un fichier msi. Il suffit de suivre les 6 étapes de l’installation comme suit pour installer l’agent. Il y a un installation disponible
+L’installation de l’agent se fait via l’exécution d’un fichier msi. Il suffit de suivre les 6 étapes de l’installation pour installer l’agent.
+
+<a><img src="https://user-images.githubusercontent.com/20339110/27422669-625cd54c-572f-11e7-83dc-9fda279c650c.png?raw=true" align="center"></a>
 
 L’installeur créer des fichiers automatiquement dans le répertoire choisit à l’étape 3 et sur le répertoire :
  `C:\Users\USERNAME\.toast\`
