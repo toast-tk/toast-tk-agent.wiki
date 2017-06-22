@@ -6,7 +6,7 @@
 ## I.	Presentation :
 Toast TK est un ensemble de solutions harmonieuses pour réaliser les tests sur tout type de plateforme.
 
-<a href="http://toast-tk.io"><img src="https://user-images.githubusercontent.com/20339110/27422411-5a3309aa-572e-11e7-84ee-d583472c16e4.png?raw=true" align="center" height="50"></a>
+<a><img src="https://user-images.githubusercontent.com/20339110/27422411-5a3309aa-572e-11e7-84ee-d583472c16e4.png?raw=true" align="center"></a>
 
 L’agent de TOAST est le module central entre la WebApp, l’engine et les différents plugins.  
  
@@ -30,7 +30,7 @@ A noté : il n’est pas possible d’installer l’agent sur les répertoires �
 Les cahiers de tests sont découpés en scénarios. Un scénario se découpe en plusieurs actions. 
 L’enchainement des différentes actions est modulable et permet de réaliser tout type de tests sur tout type d’environnement. 
  
-<a href="http://toast-tk.io"><img src="https://user-images.githubusercontent.com/20339110/27422452-7efe5e06-572e-11e7-8ac2-8d6f8ded1162.png?raw=true" align="center" height="50"></a>
+<a><img src="https://user-images.githubusercontent.com/20339110/27422452-7efe5e06-572e-11e7-8ac2-8d6f8ded1162.png?raw=true" align="center"></a>
 Figure – Schématisation de l'utilisation de TOAST
 
 Les scénarios se basent sur :
