@@ -4,29 +4,35 @@
 # Documentation
 
 ## I.	Presentation :
-Toast TK est un ensemble de solutions harmonieuses pour réaliser les tests sur tout type de plateforme.
+Toast TK is a tool allowing to treat the data and interact with every application interface. 
 
 <a><img src="https://user-images.githubusercontent.com/20339110/27422411-5a3309aa-572e-11e7-84ee-d583472c16e4.png?raw=true" align="center"></a>
 
-L’agent de TOAST est le module central entre la WebApp, l’engine et les différents plugins.  
+Toast agent is the central interface between the WebApp, the engine and plugins.
  
 ## II.	INSTALLATION
-L’installation de l’agent est simple et se fait en 2 étapes.
+The agent installation is easy and is done in two steps. 
 
-### A.	Configurations requises :
-L’installeur de l’agent se fait sur des machines Windows 32 ou 64 bits. Deux installeurs sont disponibles pour ces deux configurations. 
-Il est cependant possible d’installer sur d’autres types de machines (Mac ou Linux) via des manipulations manuelles. 
+### A.	System requirements :
+The agent automatic installation can be done on Windows 32 or 64 bits. Two installers are available for these two configurations.
+It is also possible to install the agent on other computers (Mac or Linux) with manual manipulations. 
 
-### B.	Installation de l’agent :
-L’installation de l’agent se fait via l’exécution d’un fichier msi. Il suffit de suivre les 6 étapes de l’installation pour installer l’agent.
+### B.	Agent installation :
+The agent installation is done through the execution of a msi file. You have simply to follow the steps of the installation and the agent is installed. 
 
 <a><img src="https://user-images.githubusercontent.com/20339110/27422669-625cd54c-572f-11e7-83dc-9fda279c650c.png?raw=true" align="center"></a>
 
-L’installeur créer des fichiers automatiquement dans le répertoire choisit à l’étape 3 et sur le répertoire :
+The installation create automaticly file on the repertory choosed at the 3rd step and on the "Toast Repertory". The "Toast Repertory" is :
  `C:\Users\USERNAME\.toast\`
 
-A noté : il n’est pas possible d’installer l’agent sur les répertoires « Program Files » car cette installation requière les droits d’administrateurs. 
+Took note : it is not possible to install the agent on the repertory "Program Files" because the installation has to be done with administrations rights. 
 
+### B.	Plugins installation :
+
+The plugins has to be compiled like the toast-tk-plugin-example (https://github.com/toast-tk/toast-tk-plugin-example).
+
+The jar plugins has to be copied on the agent plugin directory : 
+ `C:\Users\USERNAME\.toast\plugins\`
 
 ## III.	Utilisation du module execution des scenarii
 ### A.	La réalisation des cahiers de tests :
