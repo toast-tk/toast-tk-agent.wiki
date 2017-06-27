@@ -22,7 +22,7 @@ The agent installation is done through the execution of a msi file. You have sim
 
 <a><img src="https://user-images.githubusercontent.com/20339110/27422669-625cd54c-572f-11e7-83dc-9fda279c650c.png?raw=true" align="center"></a>
 
-The installation create automaticly file on the repertory choosed at the 3rd step and on the "Toast Repertory". The "Toast Repertory" is :
+The installation create automaticly files on the repertory choosed at the 3rd step and on the "Toast Repertory". The "Toast Repertory" is :
  `C:\Users\USERNAME\.toast\`
 
 Took note : it is not possible to install the agent on the repertory "Program Files" because the installation has to be done with administrations rights. 
@@ -51,7 +51,7 @@ The sequencing of the actions allows to realize every kind of test on every kind
 <a><img src="https://user-images.githubusercontent.com/20339110/27422452-7efe5e06-572e-11e7-8ac2-8d6f8ded1162.png?raw=true" align="center"></a>
 
 The execution is relied on :
-* generic modules which are developed for different project and allow to mutualise the developpements
+* generic modules which are developed for different projects and allow to mutualise the developpements
 * specific modules which are developed for a specific project and allow to interact with a specific application
 
 You may ask TTK team to share some of the generic modules. Don't be shy !
